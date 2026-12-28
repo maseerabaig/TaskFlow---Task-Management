@@ -50,11 +50,11 @@ The Postman collection is available in the `postman` folder. Set `baseUrl` to `h
 
 ## Screenshots
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.jpg)
 
-![Create Task](screenshots/create-task.png)
+![Create Task](screenshots/create-task.jpg)
 
-![Edit Task](screenshots/edit-task.png)
+![Edit Task](screenshots/edit-task.jpg)
 
 ![API Tests](screenshots/api-tests.png)
 
