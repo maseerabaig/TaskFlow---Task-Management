@@ -14,6 +14,14 @@ A simple task management application built using the MERN stack for the Frigga C
 
 React, Vite, Node.js, Express.js, MongoDB, Mongoose and CSS.
 
+## Architecture
+
+- Frontend: React components, dashboard and API services.
+- Backend: Express routes, controllers and Mongoose models.
+- Database: MongoDB Atlas for task storage.
+
+The frontend communicates with the backend through REST APIs.
+
 ## Setup
 
 ### Backend
